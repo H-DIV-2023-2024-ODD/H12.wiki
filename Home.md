@@ -3,7 +3,7 @@ Welcome to the H12 wiki!
 ## Group number:- 12
 ### Mentor:-Prof.Niranjan Muchandi
 
-# Project name
+
 |SI.No.|Name|Address|Hobbies|Photo|
 |-------|------|------|-----|------|
 |1|Yallaling Obannagol| Nehru galli Mutaga,Belagavi.|Playing outdoor games|![Screenshot (62)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/675feaf7-f540-4d54-9b01-55a1f22f614f)|
