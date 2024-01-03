@@ -24,29 +24,10 @@ Assume, Weight=Mass (Acceleration due to Gravity is neglected)
  Volume=l*b*h    
        =0.000022m^3
 
- Weight=volume*density of steel
-       =0.00022*7.9
-       =0.0001738Kg
 
-## Length of Upper Pinion
+
+
  
- Length of upper pinion(l)=0.3m
- Breadth of upper pinion(b)=0.025m
- Height of upper pinion(h)=0.47m
- 
- Weight of upper pinion
- Volume=l*b*h
-       =0.000034m^3
-
- Weight=volume*density of steel
-       =0.000034*7.9
-       =0.0002686Kg
-
-## Weight of Spur Gear
-
- Total Weight=Weight of hopper+weight of small hopper+weight of upper pinion+weight of scrap+weight of gear
-             =0.000398+0.0001738+0.000268
-             =0.3462Kg
 
  Total force on the motor
  Force=Coefficient of friction*mass*gravity
