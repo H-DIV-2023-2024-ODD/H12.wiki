@@ -13,6 +13,10 @@
 ## 5.4 Link 1
 ![bar1 b](https://github.com/H-DIV-2023-2024-ODD/H12/assets/146157404/5d07ae0f-83ea-43a8-bf89-23186bee98fd)
 
+## 5.5 Assembly rack
+![assembly rack 1](https://github.com/H-DIV-2023-2024-ODD/H12/assets/146157404/abca6322-cad0-4b91-a4b2-dc3cd22d9e36)
+
+
 
 
 
