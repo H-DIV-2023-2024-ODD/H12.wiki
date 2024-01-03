@@ -16,6 +16,10 @@
 ## 5.5 Assembly rack
 ![assembly rack 1](https://github.com/H-DIV-2023-2024-ODD/H12/assets/146157404/abca6322-cad0-4b91-a4b2-dc3cd22d9e36)
 
+## 5.6 Link 2
+![link1 12](https://github.com/H-DIV-2023-2024-ODD/H12/assets/146157404/b47e2f7b-33b0-4fda-b244-45b1dcf25dfe)
+
+
 
 
 
